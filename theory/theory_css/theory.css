@@ -324,3 +324,72 @@ body {
     border-top: 1.5px solid currentColor;
     padding: 0 3px;
 }
+
+.system {
+    display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    gap: 8px;
+    margin: 8px 0;
+}
+
+.system-brace {
+    font-family: "Times New Roman", serif;
+    font-size: 4em;
+    font-weight: normal;
+    line-height: 1;
+}
+
+.system-equations {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    text-align: left;
+}
+
+.image-group {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: center;
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.image-group .analysi {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.trig-table {
+    width: 100%;
+    max-width: 750px;
+    height: auto;
+}
+
+@media (max-width: 650px) {
+    .image-group {
+        grid-template-columns: 1fr;
+    }
+
+    .image-group .analysi {
+        max-width: 300px;
+        margin: 0 auto;
+    }
+}
+
+.trig-graph {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    height: auto;
+    margin: 20px auto;
+    box-sizing: border-box;
+}
+
+.system:has(.system-equations > span:nth-child(3)) .system-brace {
+    font-size: 5em;
+}

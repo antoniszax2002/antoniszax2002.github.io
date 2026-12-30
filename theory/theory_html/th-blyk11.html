@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Γραμμικά Συστήματα</title>
+    <link rel="stylesheet" href="/theory/theory_css/theory.css">
+</head>
+<body>
+    <main class="theory-content">
+
+        <h1>ΓΡΑΜΜΙΚΑ ΣΥΣΤΗΜΑΤΑ</h1>
+
+        <section class="theory-section">
+
+            <h2>Γραμμική Εξίσωση</h2>
+
+            <div class="definition">
+                <p>Η εξίσωση:</p>
+
+                <p class="formula">
+                    αx + βy = γ, με α &ne; 0 ή β &ne; 0
+                </p>
+
+                <p>
+                    παριστάνει μία ευθεία γραμμή, γι' αυτό 
+                    ονομάζεται <strong>γραμμική εξίσωση</strong>.
+                </p>
+
+                <p>
+                    Κάθε ζεύγος αριθμών που επαληθεύει μια γραμμική 
+                    εξίσωση, λέγεται <strong>λύση της γραμμικής 
+                    εξίσωσης</strong>.
+                </p>
+            </div>
+
+            <div class="example">
+
+                <p class="example-title">Παράδειγμα:</p>
+
+                <p>Έστω η γραμμική εξίσωση:</p>
+
+                <p class="formula">
+                    x - 2y = 6
+                </p>
+
+                <p>
+                    Το ζεύγος (4, -1) είναι λύση της εξίσωσης, αφού:
+                </p>
+
+                <p class="formula">
+                    4 - 2(-1) = 6
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="theory-section">
+
+            <h2>ΓΡΑΜΜΙΚΟ ΣΥΣΤΗΜΑ 2 &times; 2</h2>
+
+            <div class="definition">
+
+                <p>
+                    Όταν έχουμε δύο γραμμικές εξισώσεις και ψάχνουμε 
+                    τις κοινές τους λύσεις (δηλ. τα κοινά σημεία των 
+                    ευθειών), τότε λύνουμε γραμμικό σύστημα δύο 
+                    εξισώσεων με δύο αγνώστους:
+                </p>
+
+                <p class="formula">
+                    <span class="system">
+                        <span class="system-brace">{</span>
+                        <span class="system-equations">
+                            <span>αx + βy = γ</span>
+                            <span>α'x - β'y = γ'</span>
+                        </span>
+                    </span>
+                </p>
+
+            </div>
+
+            <p>
+                Από την 1η γυμνασίου γνωρίζουμε ότι δύο ευθείες 
+                μπορεί να:
+            </p>
+
+            <ul>
+                <li>Έχουν ένα κοινό σημείο (τέμνονται).</li>
+
+                <li>Μην έχουν κανένα κοινό σημείο (παράλληλες).</li>
+
+                <li>Έχουν άπειρα κοινά σημεία (ταυτίζονται).</li>
+            </ul>
+
+            <div class="rule">
+
+                <p>
+                    <strong>
+                        Άρα ένα γραμμικό σύστημα μπορεί να έχει:
+                    </strong>
+                </p>
+
+                <ul>
+                    <li>Μία λύση.</li>
+                    <li>Καμία λύση.</li>
+                    <li>Άπειρες λύσεις.</li>
+                </ul>
+
+            </div>
+
+        </section>
+
+        <section class="theory-section">
+
+            <h2>Μέθοδος της αντικατάστασης</h2>
+
+            <div class="rule">
+
+                <ol>
+                    <li>
+                        Λύνω τη μία από τις δύο εξισώσεις ως προς 
+                        έναν άγνωστο και αντικαθιστώ στην άλλη, 
+                        οπότε προκύπτει μία εξίσωση με έναν άγνωστο.
+                    </li>
+
+                    <li>
+                        Στη συνέχεια, αφού βρω τον πρώτο άγνωστο, 
+                        αντικαθιστώ για να βρω και τον άλλον.
+                    </li>
+                </ol>
+
+            </div>
+
+            <div class="example">
+
+                <p class="example-title">
+                    Παράδειγμα: Να λυθεί το γραμμικό σύστημα 
+                    με μέθοδο αντικατάστασης:
+                </p>
+
+                <p class="formula">
+                    <span class="system">
+                        <span class="system-brace">{</span>
+                        <span class="system-equations">
+                            <span>2x + y = 5</span>
+                            <span>3x - y = 10</span>
+                        </span>
+                    </span>
+                </p>
+
+                <div class="solution">
+
+                    <p class="solution-title">Λύση:</p>
+
+                    <p>
+                        <strong>1ο βήμα:</strong>
+                        Λύνω την πρώτη ως προς y:
+                    </p>
+
+                    <p class="formula">
+                        y = -2x + 5
+                    </p>
+
+                    <p>
+                        <strong>2ο βήμα:</strong>
+                        Αντικαθιστώ στη δεύτερη και λύνω:
+                    </p>
+
+                    <p class="formula">
+                        3x - (-2x + 5) = 10 <br>
+                        3x + 2x - 5 = 10 <br>
+                        3x + 2x = 10 + 5 <br>
+                        5x = 15 <br>
+                        x = 3
+                    </p>
+
+                    <p>
+                        <strong>3ο βήμα:</strong>
+                        Βάζω σε μία από τις δύο όπου x το 3 
+                        και βρίσκω το y:
+                    </p>
+
+                    <p class="formula">
+                        2 &#8226; 3 + y = 5 <br>
+                        6 + y = 5 <br>
+                        y = 5 - 6 <br>
+                        y = -1
+                    </p>
+
+                    <p>
+                        Άρα το σημείο τομής των δύο ευθειών 
+                        (η λύση του συστήματος) είναι το:
+                    </p>
+
+                    <p class="formula">
+                        Α(3, -1)
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="theory-section">
+
+            <h2>Μέθοδος αντίθετων συντελεστών</h2>
+
+            <div class="rule">
+
+                <ol>
+                    <li>
+                        Πολλαπλασιάζω και τις δύο εξισώσεις με 
+                        τους κατάλληλους αριθμούς, ώστε οι 
+                        συντελεστές τουλάχιστον ενός από τους 
+                        δύο αγνώστους που θα προκύψουν, να είναι 
+                        αντίθετοι.
+                    </li>
+
+                    <li>
+                        Στη συνέχεια προσθέτουμε κατά μέλη τις 
+                        δύο εξισώσεις, οπότε τελικά πάλι προκύπτει 
+                        μία εξίσωση με έναν άγνωστο.
+                    </li>
+                </ol>
+
+            </div>
+
+            <div class="example">
+
+                <p class="example-title">
+                    Παράδειγμα: Να λυθεί το γραμμικό σύστημα 
+                    με μέθοδο αντίθετων συντελεστών:
+                </p>
+
+                <p class="formula">
+                    <span class="system">
+                        <span class="system-brace">{</span>
+                        <span class="system-equations">
+                            <span>2x + 3y = 7</span>
+                            <span>x - y = 1</span>
+                        </span>
+                    </span>
+                </p>
+
+                <div class="solution">
+
+                    <p class="solution-title">Λύση:</p>
+
+                    <p>
+                        <strong>1ο βήμα:</strong>
+                        Πολλαπλασιάζω τη δεύτερη εξίσωση 
+                        με το 3:
+                    </p>
+
+                    <p class="formula">
+
+                        <span class="system">
+                            <span class="system-brace">{</span>
+                            <span class="system-equations">
+                                <span>2x + 3y = 7</span>
+                                <span>x - y = 1 (&#8226;3)</span>
+                            </span>
+                        </span>
+
+                        &nbsp; &hArr; &nbsp;
+
+                        <span class="system">
+                            <span class="system-brace">{</span>
+                            <span class="system-equations">
+                                <span>2x + 3y = 7</span>
+                                <span>3x - 3y = 3</span>
+                            </span>
+                        </span>
+
+                    </p>
+
+                    <p>
+                        <strong>2ο βήμα:</strong>
+                        Προσθέτω κατά μέλη:
+                    </p>
+
+                    <p class="formula">
+                        2x + 3y + 3x - 3y = 7 + 3 <br>
+                        5x = 10 <br>
+                        x = 2
+                    </p>
+
+                    <p>
+                        <strong>3ο βήμα:</strong>
+                        Αντικαθιστώ όπου θέλω για να βρω 
+                        και το y:
+                    </p>
+
+                    <p class="formula">
+                        2 &#8226; 2 + 3y = 7 <br>
+                        4 + 3y = 7 <br>
+                        3y = 7 - 4 <br>
+                        3y = 3 <br>
+                        y = 1
+                    </p>
+
+                    <p>
+                        Άρα το κοινό σημείο των ευθειών 
+                        (η λύση του συστήματος) είναι το:
+                    </p>
+
+                    <p class="formula">
+                        Β(2, 1)
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+</body>
+</html>

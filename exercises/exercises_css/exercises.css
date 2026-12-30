@@ -293,3 +293,25 @@ body {
         font-size: 17px;
     }
 }
+
+.system {
+    display: inline-flex;
+    align-items: center;
+    vertical-align: middle;
+    gap: 8px;
+    margin: 8px 0;
+}
+
+.system-brace {
+    font-family: "Times New Roman", serif;
+    font-size: 4em;
+    font-weight: normal;
+    line-height: 1;
+}
+
+.system-equations {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    text-align: left;
+}

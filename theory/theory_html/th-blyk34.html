@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Οι Τριγωνομετρικές Συναρτήσεις</title>
+    <link rel="stylesheet" href="/theory/theory_css/theory.css">
+</head>
+<body>
+    <main class="theory-content">
+
+        <h1>ΟΙ ΤΡΙΓΩΝΟΜΕΤΡΙΚΕΣ ΣΥΝΑΡΤΗΣΕΙΣ</h1>
+
+        <section class="theory-section">
+
+            <h2>Περιοδική Συνάρτηση</h2>
+
+            <div class="definition">
+
+                <p>
+                    Μία συνάρτηση f με πεδίο ορισμού το Α 
+                    λέγεται <strong>περιοδική</strong>, 
+                    όταν υπάρχει αριθμός Τ &gt; 0, τέτοιος 
+                    ώστε για κάθε x &isin; Α να ισχύει:
+                </p>
+
+                <ol type="i">
+
+                    <li>
+                        x + Τ &isin; Α, x - Τ &isin; Α
+                    </li>
+
+                    <li>
+                        f(x + Τ) = f(x - Τ) = f(x)
+                    </li>
+
+                </ol>
+
+                <p>
+                    Ο πραγματικός αριθμός Τ λέγεται 
+                    <strong>περίοδος της συνάρτησης f</strong>.
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="theory-section">
+
+            <h2>Τριγωνομετρικές Συναρτήσεις Πραγματικών Αριθμών</h2>
+
+            <h3>Συνάρτηση Ημίτονο και Συνημίτονο</h3>
+
+            <p>Επειδή:</p>
+
+            <p class="formula">
+                ημ(ω + 360&deg;) = ημ(ω - 360&deg;) = ημω
+            </p>
+
+            <p>για κάθε x &isin; &#8477; θα ισχύει:</p>
+
+            <p class="formula">
+                ημ(x + 2π) = ημ(x - 2π) = ημx
+            </p>
+
+            <div class="rule">
+
+                <p>
+                    Άρα η συνάρτηση ημίτονο είναι 
+                    περιοδική με περίοδο <strong>2π</strong>.
+                </p>
+
+                <p>
+                    Όμοια, η συνάρτηση συνημίτονο είναι 
+                    περιοδική με περίοδο <strong>2π</strong>.
+                </p>
+
+            </div>
+
+            <h3>Συνάρτηση Εφαπτομένη και Συνεφαπτομένη</h3>
+
+            <p>Επειδή:</p>
+
+            <p class="formula">
+                εφ(x + π) = εφ(x - π) = εφx
+            </p>
+
+            <p>
+                για κάθε x &isin; &#8477; - {x | συνx = 0},
+                η συνάρτηση εφαπτομένη είναι περιοδική
+                με περίοδο π.
+            </p>
+
+            <p>
+                Όμοια, η συνάρτηση συνεφαπτομένη είναι
+                περιοδική με περίοδο π, για κάθε
+                x &isin; &#8477; - {x | ημx = 0}.
+            </p>
+
+            <div class="rule">
+
+                <p>
+                    Οι συναρτήσεις εφαπτομένη και συνεφαπτομένη
+                    είναι περιοδικές με περίοδο <strong>π</strong>.
+                </p>
+
+            </div>
+
+        </section>
+
+        <section class="theory-section">
+
+            <h2>ΜΕΛΕΤΗ ΤΡΙΓΩΝΟΜΕΤΡΙΚΩΝ ΣΥΝΑΡΤΗΣΕΩΝ</h2>
+
+            <h3>Μελέτη της ημx</h3>
+
+            <p class="formula">
+                f(x) = ημx, x &isin; [0, 2π]
+            </p>
+
+            <div class="definition">
+
+                <p><strong>Μονοτονία</strong></p>
+
+                <p>Η f είναι:</p>
+
+                <ul>
+
+                    <li>
+                        Γνησίως αύξουσα στο διάστημα
+                        [0, π/2].
+                    </li>
+
+                    <li>
+                        Γνησίως φθίνουσα στο διάστημα
+                        [π/2, 3π/2].
+                    </li>
+
+                    <li>
+                        Γνησίως αύξουσα στο διάστημα
+                        [3π/2, 2π].
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div class="rule">
+
+                <p><strong>Ακρότατα</strong></p>
+
+                <p>Η f παρουσιάζει:</p>
+
+                <ul>
+
+                    <li>
+                        Μέγιστο για x = π/2,
+                        το ημ(π/2) = 1.
+                    </li>
+
+                    <li>
+                        Ελάχιστο για x = 3π/2,
+                        το ημ(3π/2) = -1.
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <h4>Γραφική Παράσταση f(x) = ημx</h4>
+
+            <img class="analysi trig-graph"
+                src="/images/trig-sin-graph.png"
+                alt="Γραφική παράσταση ημιτόνου και περιοδική επανάληψη">
+
+        </section>
+
+        <section class="theory-section">
+
+            <h3>Μελέτη της συνx</h3>
+
+            <p class="formula">
+                f(x) = συνx, x &isin; [0, 2π]
+            </p>
+
+            <div class="definition">
+
+                <p><strong>Μονοτονία</strong></p>
+
+                <p>Η f είναι:</p>
+
+                <ul>
+
+                    <li>
+                        Γνησίως φθίνουσα στο διάστημα
+                        [0, π].
+                    </li>
+
+                    <li>
+                        Γνησίως αύξουσα στο διάστημα
+                        [π, 2π].
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <div class="rule">
+
+                <p><strong>Ακρότατα</strong></p>
+
+                <p>Η f παρουσιάζει:</p>
+
+                <ul>
+
+                    <li>
+                        Μέγιστο για x = 0 και x = 2π,
+                        το συν0 = συν(2π) = 1.
+                    </li>
+
+                    <li>
+                        Ελάχιστο για x = π,
+                        το συνπ = -1.
+                    </li>
+
+                </ul>
+
+            </div>
+
+            <h4>Γραφική Παράσταση f(x) = συνx</h4>
+
+            <img class="analysi trig-graph"
+                src="/images/trig-cos-graph.png"
+                alt="Γραφική παράσταση συνημιτόνου και περιοδική επανάληψη">
+
+        </section>
+
+        <section class="theory-section">
+
+            <h3>Μελέτη της εφx</h3>
+
+            <p class="formula">
+                f(x) = εφx, x &isin; (-π/2, π/2)
+            </p>
+
+            <div class="definition">
+
+                <p><strong>Μονοτονία</strong></p>
+
+                <p>Η f είναι:</p>
+
+                <ul>
+                    <li>
+                        Γνησίως αύξουσα στο διάστημα
+                        (-π/2, π/2).
+                    </li>
+                </ul>
+
+            </div>
+
+            <div class="rule">
+
+                <p><strong>Κατακόρυφες Ασύμπτωτες</strong></p>
+
+                <p>
+                    Όταν το x τείνει στο -π/2 από τα δεξιά
+                    και στο π/2 από τα αριστερά, οι τιμές
+                    της f τείνουν στο -&infin; και +&infin;
+                    αντίστοιχα.
+                </p>
+
+                <p>
+                    Γι' αυτό ονομάζουμε τις ευθείες:
+                </p>
+
+                <p class="formula">
+
+                    x = -
+
+                    <span class="fraction">
+                        <span class="numerator">π</span>
+                        <span class="denominator">2</span>
+                    </span>
+
+                    και
+
+                    x = 
+
+                    <span class="fraction">
+                        <span class="numerator">π</span>
+                        <span class="denominator">2</span>
+                    </span>
+
+                </p>
+
+                <p>
+                    <strong>κατακόρυφες ασύμπτωτες</strong>
+                    της γραφικής παράστασης της f.
+                </p>
+
+            </div>
+
+            <h4>Γραφική Παράσταση f(x) = εφx</h4>
+
+            <img class="analysi trig-graph"
+                src="/images/trig-tan-graph.png"
+                alt="Γραφική παράσταση εφαπτομένης με κατακόρυφες ασύμπτωτες">
+
+        </section>
+
+    </main>
+</body>
+</html>

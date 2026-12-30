@@ -1,0 +1,295 @@
+:root {
+    --primary: #163d70;
+    --secondary: #2878c7;
+    --background: #edf5fc;
+    --light-blue: #e8f3ff;
+    --yellow: #e6b83e;
+    --light-yellow: #fff4cc;
+    --white: #ffffff;
+    --text: #26374a;
+    --border: #dce8f3;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 25px;
+    background-color: var(--background);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Κεντρικό περιεχόμενο */
+
+.exercises-content {
+    max-width: 1000px;
+    width: 100%;
+    margin: 20px auto;
+}
+
+/* Κύριος τίτλος */
+
+.exercises-content h1 {
+    text-align: center;
+    color: var(--white);
+    background-color: var(--primary);
+
+    font-size: 30px;
+    line-height: 1.4;
+
+    padding: 25px;
+    margin: 0;
+
+    border-radius: 12px 12px 0 0;
+}
+
+/* Υπότιτλος */
+
+.page-subtitle {
+    text-align: center;
+    background-color: var(--light-yellow);
+    color: var(--primary);
+
+    font-weight: bold;
+    font-size: 20px;
+
+    padding: 12px;
+    margin: 0 0 35px;
+
+    border-bottom: 3px solid var(--yellow);
+    border-radius: 0 0 12px 12px;
+}
+
+/* Ενότητες ασκήσεων */
+
+.exercise-section {
+    margin-bottom: 35px;
+}
+
+.exercise-section h2 {
+    color: var(--primary);
+    font-size: 24px;
+
+    padding-bottom: 10px;
+    border-bottom: 2px solid var(--border);
+}
+
+/* Πλαίσιο κάθε άσκησης */
+
+.exercise {
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--secondary);
+    border-radius: 12px;
+
+    padding: 25px;
+    margin-bottom: 25px;
+
+    box-shadow: 0 4px 15px rgba(22, 61, 112, 0.06);
+}
+
+/* Τίτλος άσκησης */
+
+.exercise-title {
+    display: inline-block;
+
+    background-color: var(--light-yellow);
+    color: var(--primary);
+
+    border-radius: 6px;
+    padding: 7px 16px;
+    margin: 0 0 15px;
+
+    font-size: 19px;
+}
+
+/* Εκφώνηση άσκησης */
+
+.exercise-instruction {
+    color: var(--primary);
+    font-weight: bold;
+    margin: 0 0 20px;
+}
+
+/* Ερωτήσεις */
+
+.questions {
+    padding-left: 30px;
+    margin: 15px 0;
+}
+
+.questions > li {
+    padding: 10px 5px;
+    margin-bottom: 5px;
+    border-bottom: 1px solid var(--border);
+}
+
+.questions > li:last-child {
+    border-bottom: none;
+}
+
+.questions li::marker {
+    color: var(--primary);
+    font-weight: bold;
+}
+
+/* Ελληνική αρίθμηση: α, β, γ, δ */
+
+.greek-list {
+    list-style-type: lower-greek;
+    padding-left: 30px;
+    margin-top: 15px;
+}
+
+.greek-list li {
+    padding: 6px 0;
+}
+
+/* Άσκηση με γεωμετρικό σχήμα */
+
+.exercise-with-figure {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 30px;
+}
+
+.exercise-image {
+    display: block;
+
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+
+    margin: 15px auto;
+    border-radius: 8px;
+}
+
+/* Μαθηματικοί τύποι */
+
+.formula {
+    background-color: var(--light-blue);
+    color: var(--primary);
+
+    font-size: 19px;
+    font-weight: bold;
+    text-align: center;
+
+    padding: 15px;
+    border-radius: 8px;
+    overflow-wrap: anywhere;
+}
+
+/* Διανύσματα */
+
+.vector {
+    position: relative;
+    display: inline-block;
+    padding-top: 8px;
+}
+
+.vector::before {
+    content: "";
+    position: absolute;
+    top: 5px;
+    left: 0;
+    width: 100%;
+    border-top: 1.5px solid currentColor;
+}
+
+.vector::after {
+    content: "";
+    position: absolute;
+    top: 2px;
+    right: 0;
+    width: 6px;
+    height: 6px;
+
+    border-top: 1.5px solid currentColor;
+    border-right: 1.5px solid currentColor;
+
+    transform: rotate(45deg);
+}
+
+/* Κλάσματα */
+
+.fraction {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: stretch;
+    vertical-align: middle;
+    text-align: center;
+    line-height: 1.4;
+    margin: 0 4px;
+}
+
+.numerator {
+    border-bottom: 1.5px solid currentColor;
+    padding: 0 5px;
+}
+
+.denominator {
+    padding: 0 5px;
+}
+
+/* Ρίζες */
+
+.radical {
+    display: inline-flex;
+    align-items: baseline;
+    vertical-align: middle;
+}
+
+.radical-symbol {
+    font-size: 1.2em;
+}
+
+.radicand {
+    border-top: 1.5px solid currentColor;
+    padding: 0 3px;
+}
+
+/* Προσαρμογή για κινητά */
+
+@media (max-width: 650px) {
+
+    body {
+        padding: 12px;
+        font-size: 16px;
+    }
+
+    .exercises-content h1 {
+        font-size: 23px;
+        padding: 20px 12px;
+    }
+
+    .page-subtitle {
+        font-size: 18px;
+    }
+
+    .exercise-section h2 {
+        font-size: 21px;
+    }
+
+    .exercise {
+        padding: 17px;
+    }
+
+    .exercise-with-figure {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .exercise-image {
+        max-width: 100%;
+    }
+
+    .formula {
+        font-size: 17px;
+    }
+}

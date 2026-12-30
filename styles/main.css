@@ -1,0 +1,235 @@
+:root {
+    --primary: #163d70;
+    --secondary: #2878c7;
+    --background: #edf5fc;
+    --light-blue: #e8f3ff;
+    --yellow: #e6b83e;
+    --light-yellow: #fff4cc;
+    --white: #ffffff;
+    --text: #26374a;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+/* Επικεφαλίδα */
+
+.header {
+    background-color: var(--primary);
+    color: white;
+    padding: 30px 20px;
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    border-bottom: 4px solid var(--yellow);
+}
+
+/* Κεντρικό περιεχόμενο */
+
+.content {
+    max-width: 1000px;
+    width: 90%;
+    margin: 60px auto;
+}
+
+.select-class {
+    color: var(--primary);
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+/* Γυμνάσιο και Λύκειο */
+
+.classes {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 30px;
+}
+
+.gymnasio,
+.lykeio {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+
+    padding: 30px;
+    background-color: var(--white);
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(22, 61, 112, 0.1);
+}
+
+.gym-title,
+.lyk-title {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--primary);
+
+    padding-bottom: 15px;
+    margin-bottom: 10px;
+    border-bottom: 3px solid var(--yellow);
+}
+
+/* Κουμπιά επιλογής τάξης */
+
+.grade summary,
+.direct-grade {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+
+    padding: 20px 17px;
+    background-color: var(--light-blue);
+    color: var(--primary);
+
+    border: 1px solid #d5e5f5;
+    border-radius: 8px;
+
+    font-size: 18px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.grade summary {
+    list-style: none;
+}
+
+.grade summary::-webkit-details-marker {
+    display: none;
+}
+
+/* Βελάκι επιλογής */
+
+.grade summary::after {
+    content: "▾";
+    font-size: 20px;
+    transition: transform 0.2s;
+}
+
+.grade[open] summary::after {
+    transform: rotate(180deg);
+}
+
+.direct-grade::after {
+    content: "→";
+}
+
+/* Hover και επιλεγμένη τάξη */
+
+.grade summary:hover,
+.grade[open] summary,
+.direct-grade:hover {
+    background-color: var(--primary);
+    color: white;
+}
+
+/* Επιλογές μαθημάτων */
+
+.subjects {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+
+    padding: 15px;
+    margin-top: 8px;
+
+    background-color: #f3f7fc;
+    border-radius: 8px;
+}
+
+.subjects a {
+    display: block;
+    padding: 15px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 7px;
+
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+/* Άλγεβρα */
+
+.algebra {
+    background-color: var(--primary);
+    color: white;
+}
+
+.algebra:hover {
+    background-color: var(--secondary);
+}
+
+/* Γεωμετρία και Κατεύθυνση */
+
+.geometry,
+.direction {
+    background-color: var(--light-yellow);
+    color: #79550b;
+}
+
+.geometry:hover,
+.direction:hover {
+    background-color: var(--yellow);
+}
+
+.subjects a:hover {
+    transform: translateY(-2px);
+}
+
+.classes a:focus-visible,
+.grade summary:focus-visible {
+    outline: 3px solid var(--secondary);
+    outline-offset: 3px;
+}
+
+/* Κινητά και tablet */
+
+@media (max-width: 650px) {
+    .classes {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .gymnasio,
+    .lykeio {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .header {
+        font-size: 25px;
+    }
+
+    .content {
+        margin: 30px auto;
+    }
+
+    .select-class {
+        font-size: 23px;
+    }
+
+    .grade summary,
+    .direct-grade {
+        font-size: 16px;
+    }
+}

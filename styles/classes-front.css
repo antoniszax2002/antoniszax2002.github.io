@@ -1,0 +1,261 @@
+:root {
+    --primary: #163d70;
+    --secondary: #2878c7;
+    --background: #edf5fc;
+    --light-blue: #e8f3ff;
+    --yellow: #e6b83e;
+    --light-yellow: #fff4cc;
+    --white: #ffffff;
+    --text: #26374a;
+    --border: #dce8f3;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--background);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+/* Επικεφαλίδα */
+
+.header {
+    background-color: var(--primary);
+    color: white;
+    padding: 25px;
+    text-align: center;
+    border-bottom: 4px solid var(--yellow);
+}
+
+.header h1 {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+/* Επιστροφή στην αρχική */
+
+.back-button {
+    display: inline-block;
+    text-decoration: none;
+    color: white;
+    font-size: 15px;
+    padding: 8px 15px;
+    border-radius: 6px;
+    background-color: rgba(255, 255, 255, 0.12);
+    transition: background-color 0.2s;
+}
+
+.back-button:hover {
+    background-color: rgba(255, 255, 255, 0.25);
+}
+
+/* Κεντρικό περιεχόμενο */
+
+.content {
+    max-width: 1050px;
+    width: 90%;
+    margin: 40px auto;
+}
+
+.chapters-title {
+    text-align: center;
+    color: var(--primary);
+    font-size: 26px;
+    margin-bottom: 30px;
+}
+
+/* Λίστα κεφαλαίων */
+
+.chapters {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Κάθε κεφάλαιο */
+
+.chapter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+
+    background-color: var(--white);
+    border: 1px solid var(--border);
+    border-left: 5px solid var(--secondary);
+    border-radius: 10px;
+
+    padding: 22px;
+    box-shadow: 0 3px 10px rgba(22, 61, 112, 0.05);
+
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.chapter:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(22, 61, 112, 0.1);
+}
+
+/* Όνομα κεφαλαίου */
+
+.chapter-name {
+    font-size: 19px;
+    font-weight: bold;
+    color: var(--primary);
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+/* Κουμπιά */
+
+.chapter-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.chapter-buttons a {
+    display: block;
+    padding: 12px 20px;
+    text-decoration: none;
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 7px;
+    transition: background-color 0.2s, transform 0.2s;
+}
+
+/* Κουμπί θεωρίας */
+
+.theory {
+    background-color: var(--primary);
+    color: white;
+}
+
+.theory:hover {
+    background-color: var(--secondary);
+}
+
+/* Κουμπί ασκήσεων */
+
+.exercises {
+    background-color: var(--light-yellow);
+    color: #79550b;
+}
+
+.exercises:hover {
+    background-color: var(--yellow);
+}
+
+.chapter-buttons a:active {
+    transform: scale(0.97);
+}
+
+.chapter-buttons a:focus-visible,
+.back-button:focus-visible {
+    outline: 3px solid var(--secondary);
+    outline-offset: 3px;
+}
+
+/* Κινητά και tablet */
+
+@media (max-width: 650px) {
+    .header h1 {
+        font-size: 25px;
+    }
+
+    .content {
+        width: 94%;
+        margin: 25px auto;
+    }
+
+    .chapter {
+        flex-direction: column;
+        align-items: stretch;
+        padding: 18px;
+        gap: 15px;
+    }
+
+    .chapter-name {
+        font-size: 17px;
+    }
+
+    .chapter-buttons a {
+        flex: 1;
+        padding: 12px;
+    }
+}
+
+/* Πλάτος κεντρικού περιεχομένου */
+
+.content {
+    max-width: 800px;
+}
+
+/* Απόσταση μεταξύ των κεφαλαίων */
+
+.chapters {
+    gap: 20px;
+}
+
+/* Πλαίσιο κάθε κεφαλαίου */
+
+.chapter {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 18px;
+
+    background-color: white;
+    padding: 22px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+/* Όνομα κεφαλαίου */
+
+.chapter-name {
+    font-size: 19px;
+    font-weight: bold;
+    color: var(--primary);
+    line-height: 1.5;
+}
+
+/* Διάταξη κουμπιών */
+
+.chapter-buttons {
+    display: flex;
+    gap: 12px;
+}
+
+.chapter-buttons a {
+    flex: 1;
+    padding: 14px;
+    font-size: 15px;
+    font-weight: bold;
+    text-align: center;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+/* Προσαρμογή για κινητά */
+
+@media (max-width: 650px) {
+    .chapter {
+        padding: 15px;
+    }
+
+    .chapter-name {
+        font-size: 17px;
+    }
+
+    .chapter-buttons a {
+        font-size: 13px;
+        padding: 12px 8px;
+    }
+}
